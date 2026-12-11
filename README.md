@@ -6,8 +6,10 @@ AppPad is a native macOS 26 launcher: a cursor-side panel, a full-screen app gri
 
 [Website](https://apppad.app) · [Download](https://license.apppad.app/download/latest) · [Pricing](https://apppad.app/en/#pricing) · [Update feed](https://apppad.app/appcast.xml)
 
-![AppPad panel beside the cursor](assets/screenshot-panel.jpg)
 ![AppPad full-screen grid](assets/screenshot-full.jpg)
+![AppPad panel beside the cursor](assets/screenshot-panel.jpg)
+![AppPad collections and folders](assets/screenshot-categories.jpg)
+![AppPad folder](assets/screenshot-folder.jpg)
 
 ## What you get
 
@@ -29,9 +31,9 @@ AppPad is a native macOS 26 launcher: a cursor-side panel, a full-screen app gri
 ## Download
 
 - Latest DMG: **https://license.apppad.app/download/latest**
-- Direct file: [AppPad-1.0.dmg](https://apppad.app/downloads/AppPad-1.0.dmg)
+- Direct file: [AppPad-1.2.dmg](https://apppad.app/downloads/AppPad-1.2.dmg)
 - Requires **macOS 26 or later** · Apple silicon and Intel
-- Version 1.0 · SHA-256 `e44119ce3d7a978e16a451488e8a80c10999422a6202ca24fa7ef12416383d44`
+- Version 1.2 · SHA-256 `b85769be79ebd8d28568109e783b1530c789146d447186a55c074468011c4593`
 
 Updates are delivered by Sparkle from `https://apppad.app/appcast.xml`, or manually by downloading a newer DMG.
 
